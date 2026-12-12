@@ -1,37 +1,37 @@
 [
 
     {
-        "image": "/slide/bread2.jpg",
+        "image": "/slide/bread2.webp",
         "title": "Project1",
         "proLink": "#",
         "text": "Lorem ipsum dolor sit, amet consectetur adipisicing elit."
     },
     {
-        "image": "/slide/pizza6.jpg",
+        "image": "/slide/pizza6.webp",
         "title": "Project2",
         "proLink": "#",
         "text": "gorem ipsum dolor sit, amet consectetur adipisicing elit."
     },
     {
-        "image": "/slide/cookie2.jpg",
+        "image": "/slide/cookie2.webp",
         "title": "Project3",
         "proLink": "#",
         "text": "3orem ipsum dolor sit, amet consectetur adipisicing elit."
     },
     {
-        "image": "/slide/pizza2.jpg",
+        "image": "/slide/pizza2.webp",
         "title": "Project4",
         "proLink": "#",
         "text": "4orem ipsum dolor sit, amet consectetur adipisicing elit."
     },
     {
-        "image": "/slide/coffee1.jpg",
+        "image": "/slide/coffee1.webp",
         "title": "Project5",
         "proLink": "#",
         "text": "5orem ipsum dolor sit, amet consectetur adipisicing elit."
     },
     {
-        "image": "/slide/coffee5.jpg",
+        "image": "/slide/coffee5.webp",
         "title": "Project6",
         "proLink": "#",
         "text": "6orem ipsum dolor sit, amet consectetur adipisicing elit."
