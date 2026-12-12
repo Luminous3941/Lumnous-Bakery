@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import products from '../products.json';
 import GoodSlide from './GoodSlide'
 import menu from '../menu.json';
 
-const ProductCard = ({ cartItems, setCartItems }) => {
+const ProductCard = ({ setCartItems }) => {
   // State to track the active category filter
   const [activeCategory, setActiveCategory] = useState('');
 
@@ -44,14 +44,14 @@ const ProductCard = ({ cartItems, setCartItems }) => {
           <h2 className="text-3xl font-semibold mb-3 lg:text-start px-4">
             Explore our Menu
           </h2>
-          <p className="w-full m-4 text-gray-600 lg:w-2/3 lg:items-start lg:text-start">
+          <p className="max-w-full my-4 px-4 text-gray-600 lg:w-2/3 lg:items-start lg:text-start">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente
             in explicabo fugit perferendis mollitia duci mus nobis ullam
             consectetur ex nihil, tempora sunt obcaecati odit incidunt ab!
             Obcaecati magni dolore deserunt.
           </p>
         </div>
-        <div className="grid grid-cols-3 mx-auto sm:grid-cols-4 lg:flex justify-between items-center text-center">
+        <div className="grid grid-cols-3 gap-3 mx-auto sm:grid-cols-4 lg:flex justify-between items-center text-center">
           {menu.map((menus, index) => (
             <div
               key={index}
@@ -60,10 +60,12 @@ const ProductCard = ({ cartItems, setCartItems }) => {
               <img
                 src={menus.image}
                 alt={menus.id}
+                loading="lazy"
+                decoding="async"
                 className={`cursor-pointer ${
                   activeCategory === menus.id
-                    ? 'rounded-full w-24 h-24 mx-auto border-4 border-pink-400'
-                    : 'mx-auto rounded-full w-24 h-24 object-cover hover:border-4 hover:border-pink-400'
+                    ? 'rounded-full w-16 h-16 sm:w-24 sm:h-24 mx-auto border-4 border-pink-400'
+                    : 'mx-auto rounded-full w-16 h-16 sm:w-24 sm:h-24 object-cover hover:border-4 hover:border-pink-400'
                 }`}
               />
               <p className="text-gray-500 mt-2">{menus.id}</p>
@@ -73,15 +75,17 @@ const ProductCard = ({ cartItems, setCartItems }) => {
       </div>
 
       {/* Products Section */}
-      <div className="grid grid-cols-1 mx-auto justify-between space-y-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {filteredProducts.map((product, index) => (
           <div
             key={index}
-            className="w-[95%] shadow-sm shadow-gray-400 rounded-t-xl rounded-b-sm"
+            className="min-w-0 overflow-hidden shadow-sm shadow-gray-400 rounded-xl"
           >
             <img
               src={product.image}
               alt={product.name}
+              loading="lazy"
+              decoding="async"
               className="w-full h-52 object-cover"
             />
             <p className="px-2 text-lg font-semibold mt-1">
@@ -92,12 +96,15 @@ const ProductCard = ({ cartItems, setCartItems }) => {
             </p>
             <div className='flex justify-between mb-2 px-2 items-center text-center'>
               <p className=" text-xl font-semibold mt-1">${product.price}</p>
-              <a
+              <button
+                type="button"
+                aria-label={`Add ${product.name} to cart`}
                 onClick={() => addToCart(product)}
-                className=" hover:text-pink-400 font-semibold text-3xl"
+                className="inline-flex min-h-11 items-center gap-1 px-2 hover:text-pink-400 font-semibold"
               >
-                <i class='bx bxs-cart'></i>
-              </a>
+                <i className="bx bxs-cart text-xl" aria-hidden="true"></i>
+                Add
+              </button>
             </div>
           </div>
         ))}

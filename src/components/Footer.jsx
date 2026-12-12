@@ -16,20 +16,20 @@ const Footer = () => {
                         <a className='w-[30px] h-[30px] py-1 px-2 text-xl hover:bg-orange-400 text-white  bg-[#1f242d] border-2 rounded-full border-gray-500' href="#"><i class='bx bxl-instagram-alt' ></i></a>
                     </div>
                 </div>
-                <div className='space-y-2 w-[80%] md:w-[20%]'>
+                <div className='space-y-2 w-full min-w-0 md:w-[24%]'>
                     <p className='text-2xl font-semibold text-white  md:mb-2'>Company</p>
-                    <div className='flex md:grid justify-between '>
-                        <a className='text-gray-300 text-sm' href="#">Home</a>
-                        <a className='text-gray-300 text-sm' href="#">About Us</a>
-                        <a className='text-gray-300 text-sm' href="#">Delivery</a>
-                        <a className='text-gray-300 text-sm' href="#">Privacy policy</a>
+                    <div className='flex flex-wrap gap-2 md:grid justify-between '>
+                        <a className='text-gray-300 text-sm break-words' href="#">Home</a>
+                        <a className='text-gray-300 text-sm break-words' href="#">About Us</a>
+                        <a className='text-gray-300 text-sm break-words' href="#">Delivery</a>
+                        <a className='text-gray-300 text-sm break-words' href="#">Privacy policy</a>
                     </div>
                 </div>
-                <div className='space-y-2 w-[80%] md:w-[20%]'>
+                <div className='space-y-2 w-full min-w-0 md:w-[24%]'>
                     <p className='text-2xl font-semibold text-white mb-2'>Contact Us</p>
-                    <div className='flex md:grid justify-between '>
-                        <a className='text-gray-300 text-sm' href="#">+234 9039413863</a>
-                        <a className='text-gray-300 text-sm' href="#">luminous3941@gmail.com</a>
+                    <div className='flex flex-wrap gap-2 md:grid justify-between '>
+                        <a className='text-gray-300 text-sm break-words' href="#">+234 9039413863</a>
+                        <a className='text-gray-300 text-sm break-words' href="#">luminous3941@gmail.com</a>
                     </div>
                 </div>
             </div>
