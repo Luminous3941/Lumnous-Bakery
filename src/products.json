@@ -1,0 +1,548 @@
+[
+    {
+        "id": "Bread",
+        "name": "Classic White Bread",
+        "image": "/img2/bread1.jpg",
+        "price": "0.53",
+        "description": "Soft, fluffy white bread perfect for sandwiches or toast."
+    },
+    {
+        "id": "Bread",
+        "name": "Whole Wheat Bread",
+        "image": "/img2/bread2.jpg",
+        "price": "0.60",
+        "description": "Nutritious whole wheat bread for a healthy lifestyle."
+    },
+    {
+        "id": "Bread",
+        "name": "Multigrain Bread",
+        "image": "/img2/bread3.jpg",
+        "price": "0.67",
+        "description": "Packed with seeds and grains for added fiber and taste."
+    },
+    {
+        "id": "Bread",
+        "name": "French Baguette",
+        "image": "/img2/bread4.jpg",
+        "price": "0.73",
+        "description": "Crispy on the outside, soft on the inside—a French classic."
+    },
+    {
+        "id": "Bread",
+        "name": "Sourdough Bread",
+        "image": "/img2/bread5.jpg",
+        "price": "0.80",
+        "description": "Artisan bread with a tangy flavor and chewy texture."
+    },
+    {
+        "id": "Bread",
+        "name": "Rye Bread",
+        "image": "/img2/bread6.jpg",
+        "price": "0.67",
+        "description": "Dense and flavorful bread, great for hearty sandwiches."
+    },
+    {
+        "id": "Bread",
+        "name": "Brioche Loaf",
+        "image": "/img2/bread7.jpg",
+        "price": "0.87",
+        "description": "Rich and buttery bread, ideal for breakfast or desserts."
+    },
+    {
+        "id": "Bread",
+        "name": "Ciabatta Bread",
+        "image": "/img2/bread8.jpg",
+        "price": "0.73",
+        "description": "Rustic Italian bread with a crisp crust and airy interior."
+    },
+    {
+        "id": "Bread",
+        "name": "Garlic Bread",
+        "image": "/img2/bread9.jpg",
+        "price": "0.53",
+        "description": "Flavored with garlic and herbs for a savory treat."
+    },
+    {
+        "id": "Bread",
+        "name": "Potato Bread",
+        "image": "/img2/bread10.jpg",
+        "price": "0.60",
+        "description": "Soft and moist bread with a hint of potato flavor."
+    },
+    {
+        "id": "Bread",
+        "name": "Cinnamon Raisin Bread",
+        "image": "/img2/bread11.jpg",
+        "price": "0.67",
+        "description": "Sweet bread with a swirl of cinnamon and plump raisins."
+    },
+    {
+        "id": "Bread",
+        "name": "Focaccia Bread",
+        "image": "/img2/bread12.jpg",
+        "price": "0.73",
+        "description": "Flat Italian bread topped with herbs and olive oil."
+    },
+    {
+        "id": "Burger",
+        "name": "Classic Beef Burger",
+        "image": "/img2/burger1.jpg",
+        "price": "1.60",
+        "description": "Juicy beef patty with lettuce, tomato, and cheese."
+    },
+    {
+        "id": "Burger",
+        "name": "Chicken Burger",
+        "image": "/img2/burger2.jpg",
+        "price": "1.47",
+        "description": "Crispy fried chicken with creamy mayo and fresh veggies."
+    },
+    {
+        "id": "Burger",
+        "name": "Cheeseburger Deluxe",
+        "image": "/img2/burger3.jpg",
+        "price": "1.73",
+        "description": "Melted cheese, beef patty, and all the classic toppings."
+    },
+    {
+        "id": "Burger",
+        "name": "Veggie Burger",
+        "image": "/img2/burger4.jpg",
+        "price": "1.33",
+        "description": "Delicious plant-based patty with fresh toppings."
+    },
+    {
+        "id": "Burger",
+        "name": "BBQ Bacon Burger",
+        "image": "/img2/burger5.jpg",
+        "price": "1.87",
+        "description": "Smoky BBQ sauce, crispy bacon, and a juicy beef patty."
+    },
+    {
+        "id": "Burger",
+        "name": "Spicy Chicken Burger",
+        "image": "/img2/burger6.jpg",
+        "price": "1.60",
+        "description": "Spicy chicken fillet with creamy sauce and crunchy lettuce."
+    },
+    {
+        "id": "Burger",
+        "name": "Double Patty Burger",
+        "image": "/img2/burger7.jpg",
+        "price": "2.00",
+        "description": "Two juicy patties stacked with cheese and all the fixings."
+    },
+    {
+        "id": "Cake",
+        "name": "Classic Vanilla Cake",
+        "image": "/img2/cake1.jpg",
+        "price": "15.00",
+        "description": "Moist and fluffy vanilla cake with a creamy frosting."
+    },
+    {
+        "id": "Cake",
+        "name": "Rich Chocolate Cake",
+        "image": "/img2/cake2.jpg",
+        "price": "18.00",
+        "description": "Decadent chocolate cake with layers of ganache."
+    },
+    {
+        "id": "Cake",
+        "name": "Red Velvet Cake",
+        "image": "/img2/cake3.jpg",
+        "price": "20.00",
+        "description": "Velvety red cake with a tangy cream cheese frosting."
+    },
+    {
+        "id": "Cake",
+        "name": "Strawberry Shortcake",
+        "image": "/img2/cake5.jpg",
+        "price": "22.00",
+        "description": "Fresh strawberries layered with sponge cake and cream."
+    },
+    {
+        "id": "Cake",
+        "name": "Black Forest Cake",
+        "image": "/img2/cake6.jpg",
+        "price": "25.00",
+        "description": "Rich chocolate cake with cherries and whipped cream."
+    },
+    {
+        "id": "Cake",
+        "name": "Carrot Cake",
+        "image": "/img2/cake7.jpg",
+        "price": "18.00",
+        "description": "Spiced cake with shredded carrots and cream cheese frosting."
+    },
+    {
+        "id": "Cake",
+        "name": "Cheesecake",
+        "image": "/img2/cake8.jpg",
+        "price": "20.00",
+        "description": "Creamy cheesecake with a graham cracker crust."
+    },
+    {
+        "id": "Cake",
+        "name": "Rainbow Layer Cake",
+        "image": "/img2/cake9.jpg",
+        "price": "30.00",
+        "description": "Vibrant layers of colorful cake with buttercream."
+    },
+    {
+        "id": "Cake",
+        "name": "Coffee Walnut Cake",
+        "image": "/img2/cake10.jpg",
+        "price": "19.00",
+        "description": "Rich coffee-flavored cake with crunchy walnuts."
+    },
+    {
+        "id": "Cake",
+        "name": "Marble Cake",
+        "image": "/img2/cake11.jpg",
+        "price": "15.00",
+        "description": "Swirled vanilla and chocolate cake for a classic treat."
+    },
+    {
+        "id": "Cake",
+        "name": "Pineapple Upside-Down Cake",
+        "image": "/img2/cake12.jpg",
+        "price": "18.00",
+        "description": "Sweet and tangy pineapple-topped cake."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Dark Chocolate Bar",
+        "image": "/img2/chocolate1.jpg",
+        "price": "5.00",
+        "description": "Rich and smooth dark chocolate with intense flavor."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Milk Chocolate Bar",
+        "image": "/img2/chocolate2.jpg",
+        "price": "4.50",
+        "description": "Creamy and sweet milk chocolate for every occasion."
+    },
+    {
+        "id": "Chocolate",
+        "name": "White Chocolate Bar",
+        "image": "/img2/chocolate3.jpg",
+        "price": "5.00",
+        "description": "Smooth and velvety white chocolate goodness."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Hazelnut Chocolate",
+        "image": "/img2/chocolate4.jpg",
+        "price": "6.00",
+        "description": "Chocolate filled with crunchy hazelnuts."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Mint Chocolate",
+        "image": "/img2/chocolate5.jpg",
+        "price": "5.50",
+        "description": "Refreshing mint combined with rich chocolate."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Salted Caramel Chocolate",
+        "image": "/img2/chocolate6.jpg",
+        "price": "6.50",
+        "description": "Sweet and salty caramel encased in chocolate."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Truffle Assortment",
+        "image": "/img2/chocolate7.jpg",
+        "price": "15.00",
+        "description": "A selection of gourmet chocolate truffles."
+    },
+    {
+        "id": "Chocolate",
+        "name": "Peanut Butter Chocolate",
+        "image": "/img2/chocolate8.jpg",
+        "price": "5.50",
+        "description": "Creamy peanut butter in a chocolate shell."
+    },
+    {
+        "id": "Coffee",
+        "name": "Espresso",
+        "image": "/img2/coffee1.jpg",
+        "price": "2.50",
+        "description": "A strong, rich coffee shot perfect for a quick boost."
+    },
+    {
+        "id": "Coffee",
+        "name": "Cappuccino",
+        "image": "/img2/coffee2.jpg",
+        "price": "3.50",
+        "description": "Smooth espresso topped with steamed milk and foam."
+    },
+    {
+        "id": "Coffee",
+        "name": "Latte",
+        "image": "/img2/coffee3.jpg",
+        "price": "4.00",
+        "description": "Creamy coffee drink made with steamed milk and espresso."
+    },
+    {
+        "id": "Coffee",
+        "name": "Mocha",
+        "image": "/img2/coffee4.jpg",
+        "price": "4.50",
+        "description": "Espresso with chocolate and milk, topped with whipped cream."
+    },
+    {
+        "id": "Coffee",
+        "name": "Americano",
+        "image": "/img2/coffee5.jpg",
+        "price": "3.00",
+        "description": "Espresso diluted with hot water for a milder flavor."
+    },
+    {
+        "id": "Cookie",
+        "name": "Chocolate Chip Cookie",
+        "image": "/img2/cookie1.jpg",
+        "price": "1.50",
+        "description": "A classic cookie loaded with chocolate chips."
+    },
+    {
+        "id": "Cookie",
+        "name": "Oatmeal Cookie",
+        "image": "/img2/cookie2.jpg",
+        "price": "1.50",
+        "description": "Soft and chewy cookie made with wholesome oats."
+    },
+    {
+        "id": "Cookie",
+        "name": "Peanut Butter Cookie",
+        "image": "/img2/cookie3.jpg",
+        "price": "1.75",
+        "description": "Rich peanut butter cookie with a satisfying texture."
+    },
+    {
+        "id": "Cookie",
+        "name": "Sugar Cookie",
+        "image": "/img2/cookie4.jpg",
+        "price": "1.50",
+        "description": "Sweet and buttery cookie with a crisp edge."
+    },
+    {
+        "id": "Cookie",
+        "name": "Macadamia Nut Cookie",
+        "image": "/img2/cookie5.jpg",
+        "price": "1.75",
+        "description": "Delicious cookie with white chocolate and macadamia nuts."
+    },
+    {
+        "id": "Cookie",
+        "name": "Double Chocolate Cookie",
+        "image": "/img2/cookie6.jpg",
+        "price": "2.00",
+        "description": "Chocolate cookie with chunks of dark and milk chocolate."
+    },
+    {
+        "id": "Cookie",
+        "name": "Snickerdoodle",
+        "image": "/img2/cookie7.jpg",
+        "price": "1.50",
+        "description": "Cinnamon sugar-coated cookie with a soft interior."
+    },
+    {
+        "id": "Cookie",
+        "name": "Ginger Snap",
+        "image": "/img2/cookie8.jpg",
+        "price": "1.50",
+        "description": "Spicy and sweet cookie with a delightful crunch."
+    },
+    {
+        "id": "Cookie",
+        "name": "Lemon Cookie",
+        "image": "/img2/cookie9.jpg",
+        "price": "1.75",
+        "description": "Citrus-flavored cookie with a hint of lemon zest."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Vanilla Cupcake",
+        "image": "/img2/cupcake1.jpg",
+        "price": "3.00",
+        "description": "Fluffy vanilla cupcake with smooth buttercream frosting."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Chocolate Cupcake",
+        "image": "/img2/cupcake2.jpg",
+        "price": "3.50",
+        "description": "Rich chocolate cupcake topped with creamy frosting."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Red Velvet Cupcake",
+        "image": "/img2/cupcake3.jpg",
+        "price": "3.75",
+        "description": "Moist cupcake with a hint of cocoa and cream cheese frosting."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Lemon Cupcake",
+        "image": "/img2/cupcake4.jpg",
+        "price": "3.25",
+        "description": "Zesty lemon cupcake with tangy lemon icing."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Strawberry Cupcake",
+        "image": "/img2/cupcake5.jpg",
+        "price": "3.50",
+        "description": "Fresh strawberry cupcake topped with strawberry frosting."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Salted Caramel Cupcake",
+        "image": "/img2/cupcake6.jpg",
+        "price": "4.00",
+        "description": "Cupcake with caramel frosting and a hint of sea salt."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Coconut Cupcake",
+        "image": "/img2/cupcake7.jpg",
+        "price": "3.50",
+        "description": "Tropical cupcake with coconut frosting and flakes."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Mocha Cupcake",
+        "image": "/img2/cupcake8.jpg",
+        "price": "3.75",
+        "description": "Coffee-flavored cupcake topped with chocolate frosting."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Funfetti Cupcake",
+        "image": "/img2/cupcake9.jpg",
+        "price": "3.25",
+        "description": "Vanilla cupcake with colorful sprinkles inside and out."
+    },
+    {
+        "id": "Cupcake",
+        "name": "Carrot Cupcake",
+        "image": "/img2/cupcake10.jpg",
+        "price": "3.75",
+        "description": "Moist carrot cupcake with cream cheese frosting."
+    },
+    {
+        "id": "Donut",
+        "name": "Glazed Donut",
+        "image": "/img2/donut1.jpg",
+        "price": "1.00",
+        "description": "Classic donut with a sweet glaze."
+    },
+    {
+        "id": "Donut",
+        "name": "Chocolate Donut",
+        "image": "/img2/donut2.jpg",
+        "price": "1.25",
+        "description": "Donut covered in rich chocolate frosting."
+    },
+    {
+        "id": "Donut",
+        "name": "Sprinkle Donut",
+        "image": "/img2/donut3.jpg",
+        "price": "1.50",
+        "description": "Colorful sprinkle-topped donut."
+    },
+    {
+        "id": "Donut",
+        "name": "Cinnamon Sugar Donut",
+        "image": "/img2/donut4.jpg",
+        "price": "1.25",
+        "description": "Soft donut coated in cinnamon sugar."
+    },
+    {
+        "id": "Donut",
+        "name": "Jelly-Filled Donut",
+        "image": "/img2/donut5.jpg",
+        "price": "1.75",
+        "description": "Donut filled with sweet and tangy jelly."
+    },
+    {
+        "id": "Donut",
+        "name": "Boston Cream Donut",
+        "image": "/img2/donut6.jpg",
+        "price": "2.00",
+        "description": "Donut filled with custard and topped with chocolate."
+    },
+    {
+        "id": "Donut",
+        "name": "Powdered Sugar Donut",
+        "image": "/img2/donut7.jpg",
+        "price": "1.25",
+        "description": "Fluffy donut dusted with powdered sugar."
+    },
+    {
+        "id": "Pizza",
+        "name": "Margherita Pizza",
+        "image": "/img2/pizza1.jpg",
+        "price": "8.00",
+        "description": "Classic pizza with fresh mozzarella, tomatoes, and basil."
+    },
+    {
+        "id": "Pizza",
+        "name": "Pepperoni Pizza",
+        "image": "/img2/pizza2.jpg",
+        "price": "10.00",
+        "description": "Pizza topped with pepperoni slices and mozzarella cheese."
+    },
+    {
+        "id": "Pizza",
+        "name": "BBQ Chicken Pizza",
+        "image": "/img2/pizza3.jpg",
+        "price": "12.00",
+        "description": "Savory pizza with BBQ sauce, chicken, and onions."
+    },
+    {
+        "id": "Pizza",
+        "name": "Veggie Pizza",
+        "image": "/img2/pizza4.jpg",
+        "price": "9.50",
+        "description": "Loaded with bell peppers, olives, onions, and mushrooms."
+    },
+    {
+        "id": "Pizza",
+        "name": "Hawaiian Pizza",
+        "image": "/img2/pizza5.jpg",
+        "price": "10.50",
+        "description": "Pizza with ham, pineapple, and melted cheese."
+    },
+    {
+        "id": "Pizza",
+        "name": "Meat Lovers Pizza",
+        "image": "/img2/pizza6.jpg",
+        "price": "13.00",
+        "description": "Packed with pepperoni, sausage, ham, and bacon."
+    },
+    {
+        "id": "Pizza",
+        "name": "Cheese Pizza",
+        "image": "/img2/pizza7.jpg",
+        "price": "7.50",
+        "description": "Simple yet delicious pizza with melted cheese."
+    },
+    {
+        "id": "Pizza",
+        "name": "Buffalo Chicken Pizza",
+        "image": "/img2/pizza8.jpg",
+        "price": "12.50",
+        "description": "Spicy buffalo sauce with chicken and mozzarella cheese."
+    },
+    {
+        "id": "Pizza",
+        "name": "Supreme Pizza",
+        "image": "/img2/pizza9.jpg",
+        "price": "14.00",
+        "description": "Combination of meats, veggies, and cheese."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "image": "/menu/bread9.jpg",
+        "id": "Bread"
+    },
+    {
+        "image": "/menu/burger3.jpg",
+        "id": "Burger"
+    },
+    {
+        "image": "/menu/cake13.jpg",
+        "id": "Cake"
+    },
+    {
+        "image": "/menu/chocolate5.jpg",
+        "id": "Chocolate"
+    },
+    {
+        "image": "/menu/coffee1.jpg",
+        "id": "Coffee"
+    },
+    {
+        "image": "/menu/cookie4.jpg",
+        "id": "Cookie"
+    },
+    {
+        "image": "/menu/cupcake5.jpg",
+        "id": "Cupcake"
+    },
+    {
+        "image": "/menu/donut3.jpg",
+        "id": "Donut"
+    },
+    {
+        "image": "/menu/pizza7.jpg",
+        "id": "Pizza"
+    }
+]
